@@ -1,0 +1,1 @@
+Skjer her a?
