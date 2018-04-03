@@ -1,1 +1,5 @@
-Welcome to the wiki wiki!
+# Welcome to the wiki!
+
+Nå er den bedre.
+
+
